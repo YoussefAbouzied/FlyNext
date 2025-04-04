@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import NotificationDrop from "@/components/Notification/dropdown/NotificationDrop";
 import { SunIcon } from "@heroicons/react/24/solid";
-import { MoonIcon } from "@heroicons/react/16/solid";
+import { MoonIcon } from "@heroicons/react/24/solid";
 
 
 const HomeHeader: React.FC = () => {
